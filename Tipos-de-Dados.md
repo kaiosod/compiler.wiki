@@ -1,12 +1,26 @@
 # Liter (Literal)
 
-O Tipo liter representa um conjunto de caracteres, a declaração do tipo liter pode ser feito com aspas simples('') e aspas duplas ("").
+O tipo liter representa um conjunto de caracteres, a declaração do tipo liter pode ser feito com aspas simples('') e aspas duplas ("").
 
-```
-liter name = 'Mali' 
-liter name = "Mali" 
+```js
+liter nameLanguage = 'Mali' 
+liter nameLanguage = "Mali" 
 ```
 
 # Numb (Number/Numeral)
 
+O numb declara um numeral, podendo ser um numeral real ou inteiro
+
+```js
+numb year = 2022
+numb price = 39.74
+```
+
 # Boole (Boolean/Boleano)
+
+O Boole representa o tipo boleano ou seja uma condição binaria que no caso da linguagem será true ou false.
+
+```js
+boole x = true
+boole y = false
+```
