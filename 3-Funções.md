@@ -7,3 +7,9 @@ A linguagem apresenta o conceito de funções. Funções são blocos de código 
 helloWorld():
   show('Hello World');
 ```
+
+## Show (printar na tela)
+
+```js
+show('Hello World')
+```
