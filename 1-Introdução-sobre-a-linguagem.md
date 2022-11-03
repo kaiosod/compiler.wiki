@@ -48,7 +48,7 @@ Comentários são importantes para indicar o que o trecho de código faz, docume
 #### Exemplo
 ```js
 printName():
-//  show('Mali'); -> Trecho comentado
+//  show('Mali') -> Trecho comentado
 ```
 ## Hello World
 show('Hello World')
