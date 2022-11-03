@@ -15,6 +15,6 @@ O **loop** é uma estrutura de repetição que executa seu laço de repetição 
 ```js
 x = true
 
-loop(x==True): 
+loop(x==true): 
    show("Looping Infinito")
 ```
