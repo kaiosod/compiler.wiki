@@ -1,4 +1,4 @@
-# Doit
+## Doit
 
 O **doit** é uma estrutura de repetição que executa seu laço de repetição baseada em uma progressão.
 
@@ -7,6 +7,8 @@ O **doit** é uma estrutura de repetição que executa seu laço de repetição 
 doit i in range(1,10): 
    show(i)
 ```
+
+## Loop
 
 O **loop** é uma estrutura de repetição que executa seu laço de repetição baseada em uma condição boleana.
 
