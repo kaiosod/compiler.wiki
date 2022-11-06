@@ -1,10 +1,5 @@
 # Nome da linguagem: Mali
 
-## Objetivos
-
-### Idéia da criação
-Criação de uma linguagem para aprendizado que seja de fácil acesso no começo, e após isso dê ferramentas mais completas.
-
 ## Características
 
 Linguagem tipada e estruturada, onde a mesma pode ter dois tipos de váriaveis e pode ser divida em pequenos blocos.
