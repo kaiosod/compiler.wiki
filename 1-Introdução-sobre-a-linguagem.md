@@ -1,10 +1,10 @@
 # Nome da linguagem: Mali
 
-## :pushpin: Características
+## Características
 
 Linguagem tipada e estruturada, onde a mesma pode ter dois tipos de váriaveis e pode ser divida em pequenos blocos.
 
-## :pushpin: Tipagem
+## Tipagem
 
 liter -> Declara um conjunto de caracteres
 
@@ -28,7 +28,7 @@ boole x = true
 boole y = false
 ```
 
-## :pushpin: Palavras Reservadas
+## Palavras Reservadas
 A linguagem possui algumas palavras reservadas, que são palavras-chaves para usos de algumas funções;
 
 #### Exemplos
