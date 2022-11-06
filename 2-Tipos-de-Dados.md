@@ -16,7 +16,7 @@ numb year = 2022
 numb price = 39.74
 ```
 
-# Boole (Boolean/Boleano)
+# :pushpin: Boole (Boolean/Boleano)
 
 O Boole representa o tipo boleano ou seja uma condição binaria que no caso da linguagem será true ou false.
 
