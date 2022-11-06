@@ -19,10 +19,9 @@ numb -> Declara um numeral, podendo ser um numeral real ou inteiro
 numb year = 2022
 ```
 
-### Exemplo
-
 boole -> representa o tipo boleano ou seja uma condição binaria que no caso da linguagem será true ou false.
 
+### Exemplo
 ```js
 boole x = true
 boole y = false
