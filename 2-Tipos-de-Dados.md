@@ -1,4 +1,4 @@
-# Liter (Literal)
+# :pushpin: Liter (Literal)
 
 O tipo liter representa um conjunto de caracteres, a declaração do tipo liter pode ser feito com aspas simples('') e aspas duplas ("").
 
@@ -7,7 +7,7 @@ liter nameLanguage = 'Mali'
 liter nameLanguage = "Mali" 
 ```
 
-# Numb (Number/Numeral)
+# :pushpin: Numb (Number/Numeral)
 
 O numb declara um numeral, podendo ser um numeral real ou inteiro
 
