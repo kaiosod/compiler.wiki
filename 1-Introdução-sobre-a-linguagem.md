@@ -2,7 +2,7 @@
 
 ## Características
 
-Linguagem tipada e estruturada, onde a mesma pode ter dois tipos de váriaveis e pode ser divida em pequenos blocos.
+Linguagem que segue o paradigma de programação estruturada e é fortemente tipada, onde a mesma pode ter três tipos de váriaveis (liter,numb,boole) e pode ser divida em pequenos blocos.
 
 ## Tipagem
 
