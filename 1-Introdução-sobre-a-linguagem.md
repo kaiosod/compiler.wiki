@@ -32,3 +32,24 @@ boole -> representa o tipo boleano ou seja uma condição binaria que no caso da
 boole x = true
 boole y = false
 ```
+
+### Palavras Reservadas
+A linguagem possui algumas palavras reservadas, que são palavras-chaves para usos de algumas funções;
+
+#### Exemplos
+```js
+numb
+liter
+boole
+if
+else
+true
+false
+null
+show
+doit
+loop
+case 
+orcase
+other
+```
