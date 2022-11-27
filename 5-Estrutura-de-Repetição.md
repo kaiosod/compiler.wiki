@@ -1,6 +1,6 @@
 ## Doit
 
-O **doit** é uma estrutura de repetição que executa seu laço de repetição baseada em uma progressão, a origem da palavra reserva vem do inglês "do it" que em tradução para o português significa faça.
+O **doit** é uma estrutura de repetição que executa seu laço de repetição baseada em uma progressão, a origem da palavra reservada vem do inglês "do it" que em tradução para o português significa faça.
 
 ### Exemplo 1:
 ```js
