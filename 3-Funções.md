@@ -4,7 +4,7 @@ A linguagem apresenta o conceito de funções. Funções são blocos de código 
 
 ## Exemplo
 ```js
-function helloWorld():
+func helloWorld():
    show('Hello World')
 ```
 
